@@ -1700,3 +1700,7 @@
 - moneypiee 기록 전체(브랜치 포함)를 DTMP로 복사. **앞으로 앱 코드는 DTMP에서만 고침.** CNAME = money.scubob.com.
 - 옛 moneypiee = DTMP 복사본(.github/workflows/sync-from-dtmp.yml, 10분마다, CNAME www.moneypie.kr 유지) — moneypie.kr 만료 전까지 기존 사용자용. moneypiee에서 직접 고치지 말 것.
 - KANGYONZ 기록 전체를 DTMK로 복사, DTMK sync.yml 복사 대상 = kangsaem/DTMP. kangyonz.com 도메인은 KANGYONZ → DTMK로 옮겨야 함(사용자 설정).
+- 17:55 확인: money.scubob.com(DTMP, 브랜치 배포)·kangyonz.com(DTMK, 브랜치 배포 + 사용자 지정 도메인, HTTPS) 열림. KANGYONZ 도메인 제거·sync 워크플로 끔(disabled_manually).
+  DTMK sync.yml: Pages 단계(configure/upload/deploy) 빼고 'pages/builds' 빌드 요청만(배포 방식 = main 브랜치). 옛 moneypiee도 같은 방식(sync-from-dtmp.yml).
+- 남은 것(사용자): Cloudflare DNS money.kangyonz.com 삭제 → MONEY 저장소 삭제. KANGYONZ는 보관(또는 삭제). money.scubob.com 시세·시장 카드 브라우저 확인.
+- 데이터 이전: 브라우저 저장소는 주소별 → www.moneypie.kr에서 백업 내보내기 → money.scubob.com에서 가져오기(기기마다).
