@@ -1712,3 +1712,7 @@
 - 선택: 옛 주소(www.moneypie.kr)에만 이전 안내 띠(A안 제안, 미정). moneypie.kr 만료일 확인.
 - 선택: GitHub 도메인 인증(kangyonz.com·scubob.com) — 빈 하위 주소 가로채기 방지.
 - 리포트: 11/26 20:05 첫 DTMR 트리거 실행·배포(v5+재시도) 확인.
+
+### 2026-11-26 19:34 이전 마무리 진행(사용자 완료 보고)
+- 완료(사용자): ① money.scubob.com 시장 카드·시세 확인 ③ 가비아 DNS money.kangyonz.com 삭제·MONEY 저장소 정리·KANGYONZ 정리 ④ DTMR 리포트 실행·배포 확인 ⑥ GitHub 도메인 인증(kangyonz.com·scubob.com).
+- 남은 것: ② 데이터 옮기기(기기마다, 사용자) · ⑤ 옛 주소(www.moneypie.kr)에만 이전 안내 띠(상의 중) · moneypie.kr 만료일 확인.
